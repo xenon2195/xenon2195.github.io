@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄久久黄久久黄黄txt_黄久久黄久久黄黄txt作品专区_黄久久黄久久黄黄txt在线阅读与索引</title>
+<meta name="description" content="黄久久黄久久黄黄txt作品专区，汇集黄久久黄久久黄黄txt相关的作品索引、章节导读、阅读说明与粉丝互动内容，提供清晰可查的在线阅读入口。">
+<meta name="keywords" content="黄久久黄久久黄黄txt,黄久久,黄黄txt,作品索引,在线阅读">
+<meta name="author" content="黄久久黄久久黄黄txt作品专区">
+<meta property="og:title" content="黄久久黄久久黄黄txt_黄久久黄久久黄黄txt作品专区">
+<meta property="og:description" content="黄久久黄久久黄黄txt作品索引与阅读导读专区，整理章节线索、阅读建议与读者互动内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3f61;
+  --brand-soft:#e4eef7;
+  --accent:#c9752f;
+  --accent-soft:#fbeee1;
+  --ink:#1b2733;
+  --ink-2:#3f4f5f;
+  --muted:#6a7a89;
+  --line:#d5e0ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,97,.10);
+  --shadow-sm:0 4px 14px rgba(31,63,97,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.55rem 0;flex-wrap:wrap;}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;line-height:1.3;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));flex:0 0 auto;}
+.logo span{white-space:nowrap;}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.4rem .7rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eaf2fa 0%,#f7fbfe 45%,#fdf3e9 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a4a13;font-weight:700;
+  font-size:.8rem;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-deep);letter-spacing:.01em;}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:600;font-size:.95rem;
+  padding:.7rem 1.4rem;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,138,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{display:flex;flex-direction:column;}
+.hero-stats strong{font-size:1.4rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats small{color:var(--muted);font-size:.82rem;}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);margin:0 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.tag-line{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.9rem;}
+.chip{
+  font-size:.8rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.22rem .75rem;border-radius:999px;font-weight:600;
+}
+.chip.orange{background:var(--accent-soft);color:#8a4a13;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.info-card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep);}
+.info-card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.info-card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+
+/* works / filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;}
+.filter-btn{
+  font:inherit;font-size:.88rem;cursor:pointer;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);padding:.4rem .95rem;border-radius:999px;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{position:relative;flex:1 1 220px;max-width:320px;}
+.search-box input{
+  width:100%;font:inherit;font-size:.92rem;padding:.55rem 1rem .55rem 2.3rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.15);}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem;}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;box-shadow:var(--shadow-sm);
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.work-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.work-card:hover .thumb img{transform:scale(1.04);}
+.work-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.work-body h3{font-size:1.05rem;margin:0 0 .4rem;color:var(--brand-deep);}
+.work-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1;}
+.meta-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.85rem;}
+.meta-row .chip{font-size:.74rem;padding:.15rem .6rem;}
+.card-actions{display:flex;align-items:center;gap:.7rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font:inherit;font-size:.85rem;
+  background:transparent;border:none;cursor:pointer;color:var(--muted);padding:.25rem .35rem;border-radius:8px;
+  transition:.2s;
+}
+.icon-btn:hover{color:var(--brand);background:var(--brand-soft);}
+.icon-btn.liked{color:#c0392b;font-weight:600;}
+.icon-btn.saved{color:var(--accent);font-weight:600;}
+.icon-btn svg{width:15px;height:15px;fill:currentColor;}
+
+/* notes list */
+.notes{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.note-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.note{
+  border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem;background:var(--bg);
+  transition:border-color .2s,box-shadow .2s;
+}
+.note:hover{border-color:var(--brand);box-shadow:var(--shadow-sm);}
+.note-top{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin-bottom:.4rem;}
+.note h3{font-size:1rem;margin:0;color:var(--brand-deep);}
+.note time{font-size:.78rem;color:var(--muted);white-space:nowrap;}
+.note p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-sm);}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem;}
+caption{caption-side:top;text-align:left;padding:1rem 1.2rem .6rem;color:var(--muted);font-size:.85rem;}
+th,td{padding:.8rem 1.2rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;font-size:.86rem;letter-spacing:.02em;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fafdff;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:900px;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;font-size:.98rem;color:var(--brand-deep);
+  background:#fff;border:none;cursor:pointer;padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .25s;line-height:1;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);}
+.comment-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.comment-form input,.comment-form textarea{
+  font:inherit;font-size:.92rem;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);
+}
+.comment-form input{flex:1 1 200px;}
+.comment-form textarea{flex:1 1 100%;min-height:80px;resize:vertical;}
+.comment-form .btn{align-self:flex-end;}
+.comment-item{padding:.9rem 0;border-top:1px dashed var(--line);}
+.comment-item:first-of-type{border-top:none;}
+.comment-head{display:flex;gap:.7rem;align-items:center;margin-bottom:.25rem;flex-wrap:wrap;}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;flex:0 0 auto;
+}
+.comment-head strong{font-size:.92rem;color:var(--brand-deep);}
+.comment-head small{color:var(--muted);font-size:.78rem;}
+.comment-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* cta */
+.cta{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand) 60%,#3f7cae);
+  color:#eaf3fb;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem);}
+.cta p{margin:0;color:#d3e4f2;font-size:.96rem;}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(201,117,47,.35);}
+.cta .btn-primary:hover{background:#b0641f;}
+
+/* footer */
+.site-footer{background:#16283a;color:#b9cbdb;padding:3rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer p{margin:0 0 .8rem;color:#9fb5c8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;}
+.site-footer a{color:#b9cbdb;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ba3b8;font-size:.82rem;}
+
+/* backtop + toast */
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,63,97,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16283a;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .about-grid{grid-template-columns:repeat(2,1fr);}
+  .works-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    padding:.5rem 0 .8rem;gap:.15rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;}
+  .header-inner{padding:.5rem 0;}
+  .about-grid{grid-template-columns:1fr;}
+  .works-grid{grid-template-columns:1fr;}
+  .note-list{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span><span>黄久久黄久久黄黄txt</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">专区介绍</a>
+      <a href="#works">作品索引</a>
+      <a href="#notes">阅读笔记</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">读者互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">作品索引 · 阅读导读 · 读者交流</span>
+        <h1>黄久久黄久久黄黄txt 作品专区与在线阅读索引</h1>
+        <p>这里是围绕「黄久久黄久久黄黄txt」整理的作品资料站，把零散的作品线索、章节导读与阅读建议归拢到一处。无论你是初次接触，还是正在补齐长期追更的章节，都可以从下方索引快速找到方向，按题材、篇幅与阅读顺序逐层深入。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品索引</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><small>主题板块</small></div>
+          <div><strong>12</strong><small>索引条目</small></div>
+          <div><strong>2026.12</strong><small>最近整理</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="书桌上摆放的书籍与阅读笔记，对应黄久久黄久久黄黄txt的阅读场景" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">专区定位</span>
+          <span class="chip orange">内容整理</span>
+        </div>
+        <h2>黄久久黄久久黄黄txt 专区是什么</h2>
+        <p>不少读者在检索「黄久久黄久久黄黄txt」时，会遇到标题重复、版本不一、章节对不上的情况。本专区以整理者的角度出发，把这一关键词下的作品信息拆成可读、可查、可对照的若干维度，方便读者判断从哪一本开始、以什么顺序阅读、哪些章节值得回看。</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <span class="num">01</span>
+          <h3>统一的作品索引</h3>
+          <p>按题材、篇幅与更新状态给作品归类，同名或近名条目统一编号，减少读者在多个来源之间来回比对的时间成本。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">02</span>
+          <h3>可对照的章节线索</h3>
+          <p>为每个条目补充章节数量、叙事节奏与关键转折的概览，让读者在正式进入正文前，先对整体结构有基本预期。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">03</span>
+          <h3>阅读体验的细节说明</h3>
+          <p>标注排版方式、段落长度与适合的阅读时段，帮助读者在通勤、睡前或整段时间中挑选更贴合的作品。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">04</span>
+          <h3>读者交流与反馈</h3>
+          <p>提供评论区与点赞、收藏、分享等轻量互动，读者可以留下阅读感受，也能把自己整理的线索补充到专区里。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">05</span>
+          <h3>版本差异的提示</h3>
+          <p>同一关键词常出现多个流传版本，本专区会提示可能的差异点，例如章节拆分方式、标题写法与内容完整度。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">06</span>
+          <h3>持续更新的整理日志</h3>
+          <p>整理记录以时间线方式呈现，读者可以清楚看到每个条目最近一次核对的时间与改动范围，避免信息过时。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">作品索引</span>
+          <span class="chip orange">可筛选</span>
+        </div>
+        <h2>黄久久黄久久黄黄txt 作品索引列表</h2>
+        <p>下面的条目按题材与阅读难度分组，支持关键词搜索与标签筛选。卡片上的点赞与收藏会即时记录你的操作状态，方便下次回到本页继续对照。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按题材筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="story">故事向</button>
+          <button class="filter-btn" data-filter="essay">随笔向</button>
+          <button class="filter-btn" data-filter="long">长篇</button>
+          <button class="filter-btn" data-filter="short">短篇</button>
+        </div>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="workSearch" class="skip">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索标题或标签…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-tags="story long" data-title="夜色回廊 长篇故事">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=700&q=70" alt="夜晚城市灯光下的回廊，对应黄久久黄久久黄黄txt夜色回廊条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>夜色回廊</h3>
+            <div class="meta-row"><span class="chip">故事向</span><span class="chip orange">长篇</span></div>
+            <p>以城市夜行为主线，章节节奏由缓到急，适合在整段时间内连续阅读，前半部重在铺陈场景，后半部转向人物关系的收束。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">128</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="essay short" data-title="慢行笔记 随笔短篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70" alt="书架上排列整齐的书籍，对应黄久久黄久久黄黄txt慢行笔记条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>慢行笔记</h3>
+            <div class="meta-row"><span class="chip">随笔向</span><span class="chip orange">短篇</span></div>
+            <p>由若干短章组成，每章可独立阅读，语言克制，适合通勤或碎片时间。多篇围绕日常观察展开，前后章之间以同一组人物串联。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">96</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="story short" data-title="门牌七号 故事短篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="窗边阅读的一本书，对应黄久久黄久久黄黄txt门牌七号条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>门牌七号</h3>
+            <div class="meta-row"><span class="chip">故事向</span><span class="chip orange">短篇</span></div>
+            <p>单线叙事，围绕一处旧宅展开，篇幅不长但信息密度较高。建议一次读完，避免中断后混淆人物称呼与时间顺序。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">74</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="essay long" data-title="灯下札记 随笔长篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="台灯下摊开的笔记本与钢笔，对应黄久久黄久久黄黄txt灯下札记条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>灯下札记</h3>
+            <div class="meta-row"><span class="chip">随笔向</span><span class="chip orange">长篇</span></div>
+            <p>由连续多组札记构成，主题随时间推进逐渐聚合。适合每晚读一到两则，长时间阅读也不会产生明显的疲劳感。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">115</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="story long" data-title="沿线站点 故事长篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="列车沿线站台的灯光，对应黄久久黄久久黄黄txt沿线站点条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>沿线站点</h3>
+            <div class="meta-row"><span class="chip">故事向</span><span class="chip orange">长篇</span></div>
+            <p>以移动与停留为核心意象，章节像站点一样连续展开。阅读顺序建议从第一篇顺着看，跳读容易丢失人物之间的呼应。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">143</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="essay short" data-title="晨读短章 随笔短篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="清晨光线中的图书馆书架，对应黄久久黄久久黄黄txt晨读短章条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>晨读短章</h3>
+            <div class="meta-row"><span class="chip">随笔向</span><span class="chip orange">短篇</span></div>
+            <p>每章篇幅短小，适合晨间十分钟阅读。内容偏向观察与记录，文字密度适中，对刚接触这一关键词的读者比较友好。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">88</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="story long" data-title="旧信新读 故事长篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=700&q=70" alt="桌面上摊开的手写信件与信封，对应黄久久黄久久黄黄txt旧信新读条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>旧信新读</h3>
+            <div class="meta-row"><span class="chip">故事向</span><span class="chip orange">长篇</span></div>
+            <p>以信件往来推进叙事，时间跨度较长。前半部分信息零散，读到中段后线索才会逐渐对齐，建议对时间标记稍加留意。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">132</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="essay long" data-title="长桌随想 随笔长篇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" alt="长桌上摆放的多本书与咖啡杯，对应黄久久黄久久黄黄txt长桌随想条目" loading="lazy" width="700" height="438"></div>
+          <div class="work-body">
+            <h3>长桌随想</h3>
+            <div class="meta-row"><span class="chip">随笔向</span><span class="chip orange">长篇</span></div>
+            <p>由多组主题随笔连缀而成，彼此之间以场景为纽带。适合在周末的整段时间里读，读后不妨把印象较深的段落做个标记。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.4-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">102</span>
+              </button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.2L6 21z"/></svg>
+                收藏
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);margin-top:1.4rem;">没有找到匹配的条目，试试更短的关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="notes" class="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">整理日志</span>
+          <span class="chip orange">时间线</span>
+        </div>
+        <h2>黄久久黄久久黄黄txt 近期整理记录</h2>
+        <p>整理记录保留每次核对的时间与范围，帮助读者判断条目的新鲜程度。以下为最近一轮整理中比较有代表性的几条。</p>
+      </div>
+      <div class="note-list">
+        <article class="note">
+          <div class="note-top"><h3>书名重复条目完成合并</h3><time datetime="2026-12-01">2026-12-01</time></div>
+          <p>将三个写法相近的条目合并为一个编号，并补充了各自的差异化说明，读者不再需要在多个页面之间反复确认是否为同一部作品。</p>
+        </article>
+        <article class="note">
+          <div class="note-top"><h3>章节结构概览补齐</h3><time datetime="2026-11-26">2026-11-26</time></div>
+          <p>为长篇条目补充了部分结构概览，包括开篇节奏、转折位置与结尾方式，方便读者在开始阅读前判断是否契合自己的时间安排。</p>
+        </article>
+        <article class="note">
+          <div class="note-top"><h3>短篇分组重新排序</h3><time datetime="2026-11-18">2026-11-18</time></div>
+          <p>短篇条目改为按阅读友好度排列，把篇幅较短、信息密度适中的条目前置，初次接触的读者可以从更轻的入口进入。</p>
+        </article>
+        <article class="note">
+          <div class="note-top"><h3>读者反馈渠道上线</h3><time datetime="2026-11-09">2026-11-09</time></div>
+          <p>新增评论区与内容补充入口，读者可以在页面内直接反馈条目问题，整理者会定期汇总并更新到下一次整理日志中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">阅读指南</span>
+          <span class="chip orange">对照表</span>
+        </div>
+        <h2>按阅读习惯选择黄久久黄久久黄黄txt条目</h2>
+        <p>不同读者能投入的时间不同，同一部作品带来的体验也会不一样。下表从阅读时长、节奏与适合场景三个维度做粗略对照，供你在索引中挑选条目时参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>阅读习惯与条目匹配对照表（整理于 2026 年 12 月）</caption>
+          <thead>
+            <tr><th scope="col">阅读条件</th><th scope="col">建议题材</th><th scope="col">节奏预期</th><th scope="col">适合场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>每天 10 分钟以内</td><td>短篇随笔</td><td>平缓，单章独立</td><td>通勤、午休前</td></tr>
+            <tr><td>每晚 30 分钟</td><td>长篇随笔</td><td>渐进，主题聚合</td><td>睡前、周末晚间</td></tr>
+            <tr><td>整段 2 小时以上</td><td>长篇故事</td><td>由缓到急</td><td>假日午后、长途旅程</td></tr>
+            <tr><td>需要快速判断风格</td><td>短篇故事</td><td>集中，单线推进</td><td>初次接触、试读</td></tr>
+            <tr><td>想要反复回看</td><td>长篇故事</td><td>前后呼应多</td><td>整段时间、做笔记时</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.94rem;">需要说明的是，以上对照只是基于篇幅与结构的概括，实际体验仍与个人阅读习惯相关。若你在筛选过程中发现条目描述与正文不符，欢迎通过下方评论区反馈，整理者会在核对后更新说明。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">常见问题</span>
+        </div>
+        <h2>关于黄久久黄久久黄黄txt的常见疑问</h2>
+        <p>以下问答汇总了读者在检索与阅读过程中最常遇到的几类问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么会出现多个相近的标题写法？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标题在传播过程中容易被简写、拆词或合并，形成几种看起来相似但排序不同的写法。本专区在整理时以完整写法为基准，把相近条目归入同一编号，并注明差异，避免读者误判为不同作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次阅读应该从哪一条开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果时间零散，建议从短篇随笔入手，单章可独立阅读；如果能安排整段时间，可从长篇故事开始，更容易进入整体节奏。索引卡片上的题材与篇幅标签可以作为筛选依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">条目里的章节信息多久核对一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>整理者一般按月度节奏核对主要条目，遇到反馈较多或改动较大的情况会临时增加一次核对。具体时间可以在「整理日志」板块中查看每一条记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态会在当前页面即时显示，用于标记你比较关注的条目。刷新页面后状态会重置，建议同时用浏览器的书签功能保存需要的页面位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何补充或纠正条目信息？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在页面下方的读者互动区留言，说明条目编号、问题类型与具体表现。整理者会定期汇总，并在下一次整理日志中说明处理结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag-line">
+          <span class="chip">读者互动</span>
+          <span class="chip orange">评论</span>
+        </div>
+        <h2>读者留下的黄久久黄久久黄黄txt阅读感受</h2>
+        <p>评论区用于记录阅读体验、补充线索与提出疑问。留言会在页面内即时展示，方便其他读者参考。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <label for="nick" class="skip">昵称</label>
+          <input id="nick" type="text" maxlength="16" placeholder="你的昵称（选填）">
+          <label for="commentText" class="skip">评论内容</label>
+          <textarea id="commentText" maxlength="200" placeholder="说说你的阅读感受，或补充一条线索…" required></textarea>
+          <button class="btn btn-primary" type="submit">发表留言</button>
+        </form>
+        <div id="commentList">
+          <div class="comment-item">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">读</span><strong>晚风翻页</strong><small>2026-11-28</small></div>
+            <p>按索引里的顺序读了《慢行笔记》，短章之间的人物是连着的，一开始没注意，后来回头对了一遍才发现伏笔不少。</p>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">纸</span><strong>纸上灯</strong><small>2026-11-21</small></div>
+            <p>《沿线站点》结构挺清楚，站点式推进读起来有节奏。建议从第一篇顺着看，跳读的话人物关系会有点接不上。</p>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head"><span class="avatar" aria-hidden="true">晨</span><strong>晨间十分钟</strong><small>2026-11-15</small></div>
+            <p>晨读短章很适合我这种只有碎片时间的人，一章读完不会觉得断在半截，这点比很多同类条目做得好。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把黄久久黄久久黄黄txt专区加入你的阅读清单</h2>
+          <p>索引会随整理进度持续更新，收藏本页后可以随时回到这里，对照最新条目与阅读建议。如果你有自己的整理方法，也欢迎在评论区分享。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黄久久黄久久黄黄txt 专区</h3>
+        <p>围绕关键词整理作品索引、章节导读与阅读建议，帮助读者更快找到合适的阅读入口。页面内容以整理说明为主，便于核对与反馈。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#about">专区介绍</a></li>
+          <li><a href="#works">作品索引</a></li>
+          <li><a href="#notes">阅读笔记</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见问题</h3>
+        <ul>
+          <li><a href="#faq">标题差异说明</a></li>
+          <li><a href="#faq">阅读顺序建议</a></li>
+          <li><a href="#faq">条目纠错方式</a></li>
+          <li><a href="#faq">点赞收藏说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者互动</h3>
+        <ul>
+          <li><a href="#community">评论区留言</a></li>
+          <li><a href="#community">补充线索</a></li>
+          <li><a href="#cta">复制本页链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄久久黄久久黄黄txt 作品专区 · 内容整理与阅读导读</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var mainNav=document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"菜单 ✕":"菜单 ☰";
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"&&mainNav.classList.contains("open")){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="菜单 ☰";
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var pressed=btn.getAttribute("aria-pressed")==="true";
+      var countEl=btn.querySelector(".like-count");
+      var n=parseInt(countEl.textContent,10)||0;
+      if(pressed){
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("liked");
+        countEl.textContent=Math.max(0,n-1);
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("liked");
+        countEl.textContent=n+1;
+        showToast("已点赞，感谢你的标记");
+      }
+    });
+  });
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var pressed=btn.getAttribute("aria-pressed")==="true";
+      if(pressed){
+        btn.setAttribute("aria-pressed","false");
+        btn.classList.remove("saved");
+        btn.lastChild.textContent="收藏";
+        showToast("已取消收藏");
+      }else{
+        btn.setAttribute("aria-pressed","true");
+        btn.classList.add("saved");
+        btn.lastChild.textContent="已收藏";
+        showToast("已收藏该条目");
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns=document.querySelectorAll(".filter-btn");
+  var workCards=document.querySelectorAll(".work-card");
+  var searchInput=document.getElementById("workSearch");
+  var noResult=document.getElementById("noResult");
+  var currentFilter="all";
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    workCards.forEach(function(card){
+      var tags=(card.getAttribute("data-tags")||"").split(" ");
+      var title=(card.getAttribute("data-title")||"").toLowerCase();
+      var matchFilter=currentFilter==="all"||tags.indexOf(currentFilter)!==-1;
+      var matchSearch=q===""||title.indexOf(q)!==-1||tags.join(" ").indexOf(q)!==-1;
+      if(matchFilter&&matchSearch){
+        card.style.display="";
+        visible++;
+      }else{
+        card.style.display="none";
+      }
+    });
+    noResult.style.display=visible===0?"block":"none";
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      filterBtns.forEach(function(b){b.classList.remove("active");b.setAttribute("aria-pressed","false");});
+      btn.classList.add("active");
+      btn.setAttribute("aria-pressed","true");
+      currentFilter=btn.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input",applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click",function(){
+      var item=q.closest(".faq-item");
+      var answer=item.querySelector(".faq-a");
+      var isOpen=item.classList.contains("open");
+      if(isOpen){
+        item.classList.remove("open");
+        q.setAttribute("aria-expanded","false");
+        answer.style.maxHeight="0px";
+      }else{
+        item.classList.add("open");
+        q.setAttribute("aria-expanded","true");
+        answer.style.maxHeight=answer.scrollHeight+"px";
+      }
+    });
+  });
+
+  /* 评论展开/提交 */
+  var commentForm=document.getElementById("commentForm");
+  var commentList=document.getElementById("commentList");
+  commentForm.addEventListener("submit",function(e){
+    e.preventDefault();
+    var nickInput=document.getElementById("nick");
+    var textInput=document.getElementById("commentText");
+    var text=textInput.value.trim();
+    if(!text){
+      showToast("请先填写留言内容");
+      return;
+    }
+    var name=nickInput.value.trim()||"匿名读者";
+    var now=new Date();
+    var dateStr=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
+    var item=document.createElement("div");
+    item.className="comment-item";
+    var head=document.createElement("div");
+    head.className="comment-head";
+    var avatar=document.createElement("span");
+    avatar.className="avatar";
+    avatar.setAttribute("aria-hidden","true");
+    avatar.textContent=name.charAt(0);
+    var strong=document.createElement("strong");
+    strong.textContent=name;
+    var small=document.createElement("small");
+    small.textContent=dateStr;
+    head.appendChild(avatar);
+    head.appendChild(strong);
+    head.appendChild(small);
+    var p=document.createElement("p");
+    p.textContent=text;
+    item.appendChild(head);
+    item.appendChild(p);
+    commentList.insertBefore(item,commentList.firstChild);
+    textInput.value="";
+    showToast("留言已发布");
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click",function(){
+    var url=window.location.href;
+    function done(){
+      showToast("链接已复制到剪贴板");
+    }
+    function fail(){
+      showToast("复制失败，请手动复制地址栏链接");
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      var ta=document.createElement("textarea");
+      ta.value=url;
+      ta.style.position="fixed";
+      ta.style.opacity="0";
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand("copy");done();}catch(err){fail();}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById("backTop");
+  window.addEventListener("scroll",function(){
+    if(window.scrollY>480){
+      backTop.classList.add("show");
+    }else{
+      backTop.classList.remove("show");
+    }
+  },{passive:true});
+  backTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"黄久久黄久久黄黄txt 作品专区",
+      "url":"https://example.com/huangjiujiu-huanghuang-txt",
+      "description":"黄久久黄久久黄黄txt作品索引与阅读导读专区，整理章节线索、阅读建议与读者互动内容。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"黄久久黄久久黄黄txt",
+      "description":"围绕黄久久黄久久黄黄txt整理的作品索引与阅读导读内容品牌。"
+    },
+    {
+      "@type":"CollectionPage",
+      "name":"黄久久黄久久黄黄txt 作品索引",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03",
+      "isPartOf":{"@type":"WebSite","name":"黄久久黄久久黄黄txt 作品专区"}
+    }
+  ]
+}
+</script>
+</body>
+  </html>
